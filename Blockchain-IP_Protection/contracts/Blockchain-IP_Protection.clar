@@ -148,7 +148,6 @@
     (ok ip-id)
   )
 )
-
 ;; Transfer IP ownership with quantum-resistant proof
 (define-public (transfer-ip-ownership
   (ip-id (string-ascii 64))
