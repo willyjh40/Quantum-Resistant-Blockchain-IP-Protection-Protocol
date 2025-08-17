@@ -84,7 +84,6 @@
     (sha256 (concat base-hash (sha256 (concat base-hash data))))
   )
 )
-
 ;; Generate Merkle root for IP content verification
 (define-private (generate-merkle-root (content-hashes (list 8 (buff 32))))
   (fold merkle-combine content-hashes (sha256 0x00))
