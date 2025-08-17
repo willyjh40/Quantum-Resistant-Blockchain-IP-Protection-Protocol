@@ -319,7 +319,6 @@
     (ok true)
   )
 )
-
 ;; Emergency IP status update (admin only)
 (define-public (update-ip-status (ip-id (string-ascii 64)) (new-status (string-ascii 32)))
   (let (
