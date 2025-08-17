@@ -225,7 +225,6 @@
     (ok true)
   )
 )
-
 ;; Store quantum-resistant signature
 (define-public (store-quantum-signature
   (signature-id (string-ascii 64))
