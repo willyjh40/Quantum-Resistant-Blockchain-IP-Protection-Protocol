@@ -107,7 +107,6 @@
 )
 
 ;; Public functions
-
 ;; Register new intellectual property
 (define-public (register-ip 
   (ip-id (string-ascii 64))
