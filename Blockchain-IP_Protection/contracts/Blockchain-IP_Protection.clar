@@ -249,7 +249,6 @@
     (ok signature-id)
   )
 )
-
 ;; Verify IP authenticity using quantum-resistant proofs
 (define-public (verify-ip-authenticity
   (ip-id (string-ascii 64))
